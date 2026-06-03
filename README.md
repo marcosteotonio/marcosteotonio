@@ -133,8 +133,12 @@ Atendimento em desenvolvimento, automações, integrações e suporte técnico p
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcosteotonio&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosteotonio&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/marcosteotonio">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=marcosteotonio&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+</a>
+<a href="https://github.com/marcosteotonio?tab=repositories">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosteotonio&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</a>
 
 </div>
 
