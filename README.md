@@ -129,18 +129,23 @@ Atendimento em desenvolvimento, automações, integrações e suporte técnico p
 
 ---
 
-## GitHub Stats
+## GitHub
 
 <div align="center">
 
-<a href="https://github.com/marcosteotonio">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=marcosteotonio&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-</a>
 <a href="https://github.com/marcosteotonio?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosteotonio&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20P%C3%BAblicos-60-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/marcosteotonio">
+  <img src="https://img.shields.io/badge/GitHub-marcosteotonio-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/marcosteotonio?tab=followers">
+  <img src="https://img.shields.io/badge/Perfil-Dispon%C3%ADvel%20para%20conex%C3%B5es-1D4ED8?style=for-the-badge" />
 </a>
 
 </div>
+
+Meu GitHub reúne projetos, estudos e soluções ligadas a desenvolvimento web, APIs, automações, integrações e modernização de sistemas.
 
 ---
 
