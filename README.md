@@ -1,24 +1,26 @@
 <div align="center">
-  <a href="https://github.com/marcosrbt">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=190&section=header&text=Marcos%20Roberto%20Barbosa%20Teot%C3%B4nio&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20React%20Native%20%E2%80%A2%20React.js%20%E2%80%A2%20Node.js%20%E2%80%A2%20IA&descAlignY=58&descSize=16" />
+  <a href="https://github.com/marcosteotonio">
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=190&section=header&text=Marcos%20Roberto%20Barbosa%20Teot%C3%B4nio&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web%20%7C%20Mobile%20%7C%20Automa%C3%A7%C3%B5es%20%7C%20IA&descAlignY=58&descSize=16" />
   </a>
 </div>
 
-# 👋 Olá, eu sou Marcos Roberto Barbosa Teotônio!
+# Marcos Roberto Barbosa Teotônio
 
-### Desenvolvedor Full Stack com mais de 8 anos de experiência, especializado em React Native, React.js e Node.js, com atuação crescente em Inteligência Artificial.
+### Desenvolvedor Full Stack com 10+ anos de experiência em sistemas web, mobile, APIs, automações e Inteligência Artificial aplicada a negócios.
 
-Transformo problemas reais de negócio em sistemas web, apps, APIs, automações e integrações inteligentes. Meu foco é criar soluções que ajudam empresas a ganhar produtividade, organizar processos e reduzir trabalho manual.
+Crio soluções digitais para empresas que precisam transformar processos manuais em sistemas práticos, seguros e eficientes. Atuo no desenvolvimento de aplicações web, apps, integrações, automações, bancos de dados e soluções com IA para reduzir trabalho operacional, organizar informações e aumentar produtividade.
 
-#### Full Stack Developer | React Native • React.js • Node.js • PHP • MySQL • APIs REST • Docker • AWS • n8n • IA
+**Stack principal:** React.js, Next.js, React Native, Node.js, TypeScript, PHP, MySQL, PostgreSQL, MongoDB, Docker, AWS, APIs REST, n8n, RAG e automações com IA.
+
+**Atuação:** Americana SP e região, com atendimento remoto para todo o Brasil.
 
 ---
 
-## 🚀 Minha Stack Principal
+## Tecnologias e Habilidades
 
 <div align="center">
 
-### Frontend & Mobile
+### Frontend e Mobile
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind" />
 
@@ -26,19 +28,20 @@ Transformo problemas reais de negócio em sistemas web, apps, APIs, automações
 <br />
 
 <img src="https://img.shields.io/badge/React%20Native-Mobile-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Responsive%20UI-Interfaces-0EA5E9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UI%20Responsiva-Interfaces-0EA5E9?style=for-the-badge" />
 
-### Backend
+### Backend e Banco de Dados
 
-<img src="https://skillicons.dev/icons?i=nodejs,php,express,mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=nodejs,php,express,mysql,postgres,mongodb" />
 
 <br />
 <br />
 
-<img src="https://img.shields.io/badge/APIs%20REST-Integrações-02569B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Webhooks-Automação-0A66C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/APIs%20REST-Integra%C3%A7%C3%B5es-02569B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Webhooks-Automa%C3%A7%C3%A3o-0A66C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/pgvector-RAG-336791?style=for-the-badge" />
 
-### DevOps, Cloud & Ferramentas
+### Cloud, DevOps e Ferramentas
 
 <img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,nginx,vscode" />
 
@@ -47,133 +50,114 @@ Transformo problemas reais de negócio em sistemas web, apps, APIs, automações
 
 <img src="https://img.shields.io/badge/AWS%20SES-Email%20Service-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-
-### Automação & IA
-
-<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge" />
-<img src="https://img.shields.io/badge/IA-Automações%20Inteligentes-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/WhatsApp%20API-Integrações-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-Automa%C3%A7%C3%B5es-EA4B71?style=for-the-badge" />
 
 </div>
 
 ---
 
-## 🧩 Projetos em Destaque
+## O que eu desenvolvo
 
-### 📌 Sistema de Cobrança Digital
+### Sistemas web e dashboards administrativos
 
-**Descrição:** sistema para gestão de cobrança digital com envio de e-mails, mensagens via WhatsApp, controle de contatos, histórico de interações e apoio ao trabalho dos operadores.
+Aplicações para organizar dados, controlar processos, acompanhar operações e entregar interfaces simples para equipes internas e usuários finais.
 
-**Problema:** empresas muitas vezes não abrem e-mails, não respondem, não atendem telefone ou não retornam contatos. Isso dificulta o acompanhamento manual e reduz a produtividade da equipe.
+**Tecnologias:** React.js, Next.js, Node.js, PHP, MySQL, PostgreSQL, Tailwind CSS.
 
-**Solução:** estrutura de automação e organização de contatos para disparar notificações, registrar interações, centralizar dados e facilitar a tomada de decisão dos operadores.
+### APIs, integrações e webhooks
 
-**Tecnologias:** PHP, Node.js, MySQL, AWS SES, WhatsApp API, Docker, APIs REST.
+Backends para conectar sistemas, processar dados, automatizar rotinas e integrar serviços externos como WhatsApp, e-mail, CRMs, ERPs e plataformas internas.
 
----
+**Tecnologias:** Node.js, Express, APIs REST, Webhooks, AWS SES, Docker.
 
-### 📌 Integração com AWS SES e Webhooks
+### Automações com n8n e IA
 
-**Descrição:** backend para envio e monitoramento de e-mails usando Amazon SES, com tratamento de eventos como delivery, bounce, complaint, open e click.
+Fluxos automatizados para leitura de dados, processamento de informações, integração com bancos e APIs, atendimento assistido e rotinas com modelos de IA.
 
-**Problema:** disparos em volume precisam de controle de reputação, rastreamento de eventos, segurança de credenciais e análise de falhas de entrega.
+**Tecnologias:** n8n, IA, RAG, pgvector, APIs REST, CSV, bancos de dados.
 
-**Solução:** criação de rotas, webhooks e processamento de eventos para acompanhar a saúde dos envios e melhorar a confiabilidade da comunicação.
+### Modernização de sistemas legados
 
-**Tecnologias:** Node.js, Express, AWS SES, SNS, Webhooks, Docker.
+Evolução gradual de sistemas antigos para arquiteturas mais organizadas, com melhoria de interface, separação entre frontend e backend e padronização de integrações.
 
----
-
-### 📌 Automações com n8n e Inteligência Artificial
-
-**Descrição:** fluxos automatizados para leitura de dados, integração com APIs, processamento de informações e respostas assistidas por IA.
-
-**Problema:** tarefas repetitivas consomem tempo dos operadores e aumentam o risco de erro manual.
-
-**Solução:** criação de automações conectando CSV, APIs, banco de dados, sistemas internos e modelos de IA para acelerar tarefas operacionais.
-
-**Tecnologias:** n8n, IA, APIs REST, Webhooks, CSV, Banco de Dados.
+**Tecnologias:** PHP, React.js, Next.js, Node.js, MySQL, Docker.
 
 ---
 
-### 📌 Modernização de Sistemas Legados
+## Projetos e Experiência
 
-**Descrição:** modernização gradual de sistemas antigos em PHP para arquiteturas mais organizadas usando React.js, Next.js, Node.js e Tailwind CSS.
+### Sistema de cobrança digital
 
-**Problema:** sistemas legados dificultam manutenção, evolução, segurança e experiência do usuário.
+Sistema para gestão de cobrança com envio de e-mails, mensagens via WhatsApp, controle de contatos, histórico de interações e apoio ao trabalho de operadores.
 
-**Solução:** refatoração por etapas, separação entre frontend e backend, padronização de rotas, criação de componentes reutilizáveis e melhoria da interface.
+**Resultado:** mais organização no acompanhamento de contatos, redução de trabalho manual e mais clareza para tomada de decisão operacional.
 
-**Tecnologias:** PHP, React.js, Next.js, Node.js, Tailwind CSS, MySQL, Axios.
+### Monitoramento de e-mails com AWS SES
+
+Backend para envio e monitoramento de e-mails usando Amazon SES, com tratamento de eventos como delivery, bounce, complaint, open e click.
+
+**Resultado:** melhor controle de reputação, rastreamento de entregas e análise de falhas em disparos transacionais.
+
+### Soluções digitais para empresas
+
+Atendimento em desenvolvimento, automações, integrações e suporte técnico para empresas como Spring, BSF, B2S e Marcas Brasil.
+
+**Resultado:** melhoria de processos internos, suporte à operação e evolução contínua de sistemas digitais.
 
 ---
 
-## 📊 GitHub Stats
+## Forma de trabalho
+
+- Entendo o processo antes de programar.
+- Transformo gargalos operacionais em sistemas, APIs ou automações.
+- Priorizo código funcional, organizado e fácil de manter.
+- Cuido de segurança de credenciais, dados sensíveis e integrações.
+- Busco soluções que geram resultado prático para o negócio.
+- Evoluo sistemas legados por etapas, sem travar a operação.
+
+---
+
+## Atualmente estudando e aplicando
+
+- Inteligência Artificial aplicada a sistemas reais.
+- Agentes de IA para operação, atendimento e cobrança.
+- RAG com bancos vetoriais e pgvector.
+- Segurança em APIs, webhooks e integrações.
+- Docker, AWS e deploy de aplicações.
+- Modernização de sistemas legados.
+- Integração com WhatsApp e serviços externos.
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcosrbt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosrbt&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcosteotonio&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosteotonio&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🧠 O que estou estudando e aplicando
-
-- Inteligência Artificial aplicada a sistemas reais
-- Agentes de IA para operação, atendimento e cobrança
-- Automação de processos com n8n
-- GraphQL
-- Segurança em APIs e webhooks
-- AWS SES, reputação de envio, bounce e complaint
-- Docker e deploy de aplicações
-- Modernização de sistemas legados
-- Dashboards administrativos
-- Integração com WhatsApp e serviços externos
-
----
-
-## ⚙️ Minha forma de trabalhar
-
-Meu foco é construir soluções úteis para problemas reais de empresas.
-
-Gosto de entender o processo antes de programar, identificar gargalos operacionais e transformar isso em sistemas, APIs, automações ou integrações que economizam tempo, reduzem erros e aumentam a produtividade.
-
-Priorizo:
-
-- Código funcional e fácil de manter
-- Interfaces simples para o usuário final
-- Integrações bem documentadas
-- Segurança de credenciais e dados sensíveis
-- Automação de tarefas repetitivas
-- Evolução gradual de sistemas legados
-- Soluções que geram resultado prático para o negócio
-
----
-
-## 👨‍💻 Sobre mim
-
-Sou Desenvolvedor Full Stack com experiência em sistemas empresariais, aplicações web e mobile, automação de processos, integrações com APIs, envio de e-mails, WhatsApp, Docker, AWS e Inteligência Artificial aplicada ao dia a dia operacional.
-
-Tenho interesse em criar soluções que conectam tecnologia com resultado prático: sistemas que ajudam operadores, organizam dados, automatizam tarefas e melhoram processos internos.
-
----
-
-## 🌐 Vamos conectar?
+## Contato
 
 <div align="center">
+
+<a href="https://mrbtdigitais.com.br/">
+  <img src="https://img.shields.io/badge/Site-mrbtdigitais.com.br-0EA5E9?style=for-the-badge" />
+</a>
 
 <a href="https://www.linkedin.com/in/marcosrbt/">
   <img src="https://img.shields.io/badge/LinkedIn-Marcos%20Teot%C3%B4nio-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
-<a href="mailto:SEU_EMAIL_AQUI">
-  <img src="https://img.shields.io/badge/E--mail-Contato-red?style=for-the-badge&logo=gmail" />
+<a href="mailto:marcos@mrbtdigitais.com.br">
+  <img src="https://img.shields.io/badge/E--mail-marcos%40mrbtdigitais.com.br-red?style=for-the-badge&logo=gmail" />
 </a>
 
-<a href="https://github.com/marcosrbt">
-  <img src="https://img.shields.io/badge/GitHub-Portf%C3%B3lio-black?style=for-the-badge&logo=github" />
+<a href="https://github.com/marcosteotonio">
+  <img src="https://img.shields.io/badge/GitHub-marcosteotonio-black?style=for-the-badge&logo=github" />
 </a>
 
 </div>
