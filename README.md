@@ -6,7 +6,7 @@
 
 # Marcos Roberto Barbosa Teotônio
 
-### Desenvolvedor Full Stack com 10+ anos de experiência em sistemas web, mobile, APIs, automações e Inteligência Artificial aplicada a negócios.
+### Desenvolvedor Full Stack com mais de 20 anos de experiência em sistemas web, mobile, APIs, automações e Inteligência Artificial aplicada a negócios.
 
 Crio soluções digitais para empresas que precisam transformar processos manuais em sistemas práticos, seguros e eficientes. Atuo no desenvolvimento de aplicações web, apps, integrações, automações, bancos de dados e soluções com IA para reduzir trabalho operacional, organizar informações e aumentar produtividade.
 
